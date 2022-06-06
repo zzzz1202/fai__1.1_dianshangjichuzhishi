@@ -1,0 +1,32 @@
+#主页说明
+#图片，使用课程封面模板制作，在研发说明中。
+
+
+
+$schema: Slideshow
+
+幻灯片:
+  标题: 开篇
+  
+  背景颜色: 白 
+
+  内容:
+      #4-15单元电子商务师单元封面
+      - 图文:
+          文本: |
+            ##阿里巴巴电子商务师（四级）
+            ###实操技能课
+          图片: https://static.cleword.cn/uploads/ad35695f/G2B2rEI-Lit_UckeI8ZsH.webp.png
+
+      #插入单节课程标题图
+
+      #第一单元第一节课程标题图，每节要对应修改
+      - 图文:
+          文本: |
+            ###01 电商运营操盘能力
+            ##品类罗盘基本功能
+            #####生意参谋品类罗盘使用技巧
+          图片: https://static.cleword.cn/uploads/ad35695f/mcef1L8JZVmf70Zd_cXgB.webp.png
+
+      - 跳转: 01过渡
+

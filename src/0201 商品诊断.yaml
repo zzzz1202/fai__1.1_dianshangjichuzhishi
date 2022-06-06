@@ -1,0 +1,86 @@
+$schema: Dialog
+
+对话:
+  标题: 生意参谋-品类罗盘功能
+
+  人物列表:
+    
+    - 姓名: 大钱
+      方向: right
+      地址: https://static.cleword.cn/uploads/162cc699/WGwxp_DMLUxtyxEl7I2YB.webp.png
+    - 姓名: 小麦
+      方向: right
+      地址: https://static.cleword.cn/uploads/162cc699/ncYs9xACZ2y5bpqH2XnxP.webp.png
+    - 姓名: 小淘
+      地址: https://static.cleword.cn/uploads/162cc699/hPvciOoMTaD2Pj1evJ2X1.webp.jpg
+    - 姓名: 江老师   
+      地址: https://static.cleword.cn/uploads/ad35695f/T4k_QrmwGVv8kCccmTV2T.webp.png
+
+
+  内容:
+    - 发言:
+        谁: 江老师
+        自动播放: 是
+        说:
+          - 下面我们就来学习商品温度计的相关知识和功能吧！
+          - 你准备好了吗？
+    
+    - 单选:
+        选项:
+          - 开始吧！
+        提问方头像: https://static.cleword.cn/uploads/162cc699/ni0_RLOfh7W07SpuT5nT_.webp.png    
+
+    - 发言:
+        谁: 江老师
+        自动播放: 是
+        说:      
+          - |
+             ####1️⃣ 商品温度计功能介绍
+          - 第一，**量化商品转化率**，让您清楚转化环节存在什么问题;
+          - 第二，**商品诊断**，从页面性能、标题、属性、促销导购、宝贝描述等多角度诊断商品，提供诊治方法，让您的商品起死回生;
+          - 第三，**效果解读**，对转化效果数据进行解读，优先关注哪些地方存在问题;
+          - 第四，**无线分析**，无线端有描述区页面高度、图片查看、页面打开时长三大角度诊断，助你在无线端占领先机。
+
+          - |
+             ####2️⃣ 商品温度计怎么用
+          - 首先，先输入店铺内商品的关键词或复制商品的URL。👇
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/ad35695f/5QdOtCKk9oBIdb7RhB8NH.webp.png
+        大小: 3
+        对齐: 居中             
+
+    - 发言:
+        谁: 江老师
+        自动播放: 是
+        说:      
+            - 其次，提供pc、无线端选择，时间周期可按最近1天、最近7天、最近30天、任意一天，查看商品**转化和影响商品转化因素**检测。👇
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/ad35695f/8XEOVt5T36hixmedMasQ8.webp.png
+        大小: 3
+        对齐: 居中
+
+    - 发言:
+        谁: 江老师
+        自动播放: 是
+        说:      
+            - 此外，在PC端支持查看宝贝的转化，分为离开、间接转化和直接转化; 
+            - 并对影响宝贝转化的因素按**页面性能**、**宝贝标题**、**价格** 、**属性**、**促销导购**、**宝贝描述**、**评价**来诊断。👇
+    
+    - 图片:
+        地址: https://static.cleword.cn/uploads/ad35695f/-sp6LsJDiEnqNJiYPaGqJ.webp.png
+        大小: 3
+        对齐: 居中
+
+    - 发言:
+        谁: 江老师
+        自动播放: 是
+        说:      
+            - 同时，在无线端支持查看商品的最近1天浏览量和访客数。
+            - 对于单宝贝在无线端，通过描述页面高度、图片查看、页面打开时长三个方面进行诊断宝贝在无线端的问题，让你更好了解宝贝在无线端出现的问题。👇
+        
+    - 图片:
+        地址: https://static.cleword.cn/uploads/ad35695f/-_pmdIpJhlXLTt0DSWqWf.webp.png
+        大小: 3
+        对齐: 居中

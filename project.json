@@ -1,0 +1,16 @@
+{
+  "name": "1.1 电商基础知识",
+  "description": "",
+  "version": "1.0.0",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://surfer-modelling.cleword.cn/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://surfer.cleword.cn/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/162cc699/sttzxxXdQaIIZE3lg1oe7.webp.png"
+}
