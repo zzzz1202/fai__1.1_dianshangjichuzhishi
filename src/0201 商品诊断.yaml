@@ -13,13 +13,13 @@ $schema: Dialog
       地址: https://static.cleword.cn/uploads/162cc699/ncYs9xACZ2y5bpqH2XnxP.webp.png
     - 姓名: 小淘
       地址: https://static.cleword.cn/uploads/162cc699/hPvciOoMTaD2Pj1evJ2X1.webp.jpg
-    - 姓名: 江老师   
-      地址: https://static.cleword.cn/uploads/ad35695f/T4k_QrmwGVv8kCccmTV2T.webp.png
+    - 姓名: 杨老师
+      地址: https://static.cleword.cn/uploads/ad35695f/9Usf0aIaBELNGaLkl8tSZ.webp.png
 
 
   内容:
     - 发言:
-        谁: 江老师
+        谁: 杨老师
         自动播放: 是
         说:
           - 下面我们就来学习商品温度计的相关知识和功能吧！
@@ -31,7 +31,7 @@ $schema: Dialog
         提问方头像: https://static.cleword.cn/uploads/162cc699/ni0_RLOfh7W07SpuT5nT_.webp.png    
 
     - 发言:
-        谁: 江老师
+        谁: 杨老师
         自动播放: 是
         说:      
           - |
@@ -51,7 +51,7 @@ $schema: Dialog
         对齐: 居中             
 
     - 发言:
-        谁: 江老师
+        谁: 杨老师
         自动播放: 是
         说:      
             - 其次，提供pc、无线端选择，时间周期可按最近1天、最近7天、最近30天、任意一天，查看商品**转化和影响商品转化因素**检测。👇
@@ -62,7 +62,7 @@ $schema: Dialog
         对齐: 居中
 
     - 发言:
-        谁: 江老师
+        谁: 杨老师
         自动播放: 是
         说:      
             - 此外，在PC端支持查看宝贝的转化，分为离开、间接转化和直接转化; 
@@ -74,7 +74,7 @@ $schema: Dialog
         对齐: 居中
 
     - 发言:
-        谁: 江老师
+        谁: 杨老师
         自动播放: 是
         说:      
             - 同时，在无线端支持查看商品的最近1天浏览量和访客数。

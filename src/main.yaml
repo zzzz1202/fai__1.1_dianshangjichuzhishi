@@ -15,18 +15,18 @@ $schema: Slideshow
       - 图文:
           文本: |
             ##阿里巴巴电子商务师（四级）
-            ###实操技能课
-          图片: https://static.cleword.cn/uploads/ad35695f/G2B2rEI-Lit_UckeI8ZsH.webp.png
+            ###基础知识课
+          图片: https://static.cleword.cn/uploads/ad35695f/AyXT_U6H6ZtVzP6tkTd5G.webp.png
 
       #插入单节课程标题图
 
       #第一单元第一节课程标题图，每节要对应修改
       - 图文:
           文本: |
-            ###01 电商运营操盘能力
-            ##品类罗盘基本功能
-            #####生意参谋品类罗盘使用技巧
-          图片: https://static.cleword.cn/uploads/ad35695f/mcef1L8JZVmf70Zd_cXgB.webp.png
+            ###01 电商基础知识
+            ##电子商务基础知识
+            #####提升电商岗位认知
+          图片: https://static.cleword.cn/uploads/ad35695f/Vu2YnEybGy-xMGzk3nEdY.webp.png
 
       - 跳转: 01过渡
 
