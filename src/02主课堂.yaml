@@ -245,9 +245,9 @@ $schema: Dialog
           - 大家跟着视频中的讲解，来了解电子商务的5种运营模式吧！
 
     - 旁白: 点击视频查看：电子商务的5种运营模式👇  
-        #视频2:02m56s-05m09s
+        #视频1:02m56s-05m09s
     - 视频:
-          地址: https://static.cleword.cn/uploads/ad35695f/2iOu9zS1_ox2UOiik_14R.mp4
+          地址: https://static.cleword.cn/uploads/ad35695f/yGJstBzgdnOKe2vpMyjry.mp4
           对齐: 居中
           默认倍速: 1.5           
 
@@ -438,7 +438,7 @@ $schema: Dialog
     - 旁白: 点击视频查看：国外电商主流平台👇  
       #视频2:04m08s-06m39s
     - 视频:
-        地址: https://static.cleword.cn/uploads/ad35695f/2iOu9zS1_ox2UOiik_14R.mp4
+        地址: https://static.cleword.cn/uploads/ad35695f/TQKBrNRQU9skPKOMAJeHQ.mp4
         对齐: 居中  
         默认倍速: 1.5   
  
@@ -460,7 +460,7 @@ $schema: Dialog
     - 旁白: 点击视频查看：国内电商主流平台👇  
         #视频2:06m41s-09m42s
     - 视频:
-          地址: https://static.cleword.cn/uploads/ad35695f/2iOu9zS1_ox2UOiik_14R.mp4
+          地址: https://static.cleword.cn/uploads/ad35695f/VHL0zNlyxDZCsP2_4S3bY.mp4
           对齐: 居中  
           默认倍速: 1.5  
     
@@ -497,7 +497,7 @@ $schema: Dialog
     - 旁白: 点击视频查看：国内电商和跨境电商的对比👇 
     #视频2:01m37s-04m05s
     - 视频:
-        地址: https://static.cleword.cn/uploads/ad35695f/c3QhuusWU1yQAXzzgAup-.mp4
+        地址: https://static.cleword.cn/uploads/ad35695f/XJHu-T00XTMlSQBek0zEq.mp4
         对齐: 居中
         默认倍速: 1.5   
 
@@ -687,7 +687,7 @@ $schema: Dialog
     - 旁白: 点击视频查看：网络营销的六大特点👇 
           #视频3:02m17s-05m40s
     - 视频:
-        地址: https://static.cleword.cn/uploads/ad35695f/c3QhuusWU1yQAXzzgAup-.mp4
+        地址: https://static.cleword.cn/uploads/ad35695f/k4-VslxluutG_gUsNlvEo.mp4
         对齐: 居中
         默认倍速: 1.5   
 
