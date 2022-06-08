@@ -1,0 +1,56 @@
+$schema: Dialog
+
+对话:
+  标题: 生意参谋-品类罗盘功能
+
+  人物列表:
+    
+    - 姓名: 大钱
+      方向: right
+      地址: https://static.cleword.cn/uploads/162cc699/WGwxp_DMLUxtyxEl7I2YB.webp.png
+    - 姓名: 小麦
+      方向: right
+      地址: https://static.cleword.cn/uploads/162cc699/ncYs9xACZ2y5bpqH2XnxP.webp.png
+    - 姓名: 小淘
+      地址: https://static.cleword.cn/uploads/162cc699/hPvciOoMTaD2Pj1evJ2X1.webp.jpg
+    - 姓名: 杨老师
+      地址: https://static.cleword.cn/uploads/ad35695f/9Usf0aIaBELNGaLkl8tSZ.webp.png
+
+
+  内容:
+    - 发言:
+        谁: 杨老师
+        自动播放: 是
+        说:
+          - 下面我们就来看2个非常成功的网络营销案例吧！
+          - |
+             ####1️⃣ 百事可乐猴年广告👇
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/ad35695f/fPd5wLZE0EBSJyHPGrOxJ.webp.png
+        大小: 3
+        对齐: 居中 
+
+    - 发言:
+        谁: 杨老师
+        自动播放: 是
+        说:
+          - 在这个广告片的网络营销中，百事公司下了大功夫。
+          - 首先抓住猴年猴文化，请来六小龄童讲述泪点故事，引起消费者的浓情追忆。
+          - 其次抓住消费者心理，将老一代与年青一代结合，并用“把快乐一代一代传递下去，是为了让更多人把乐带回家”的精炼广告语进行无缝连接，构建消费者对百事可乐的品牌联想度。
+          - 之后利用网络媒体进行快速传播；同时趁此机会推出限量款产品，引爆销售。
+          - |
+             ####2️⃣ 支付宝集五福👇
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/ad35695f/2cYScnHiV7sIBRtdE2TB9.webp.png
+        大小: 3
+        对齐: 居中             
+
+    - 发言:
+        谁: 杨老师
+        自动播放: 是
+        说:      
+            - 2015年开始，支付宝在中国农历春节到来之前推出“五福红包”的活动，要求参与者收集齐“五福”：富强福、和谐福、友善福、爱国福和敬业福。
+            - 用户为了快速地集齐五福，就需要互相交换福卡，而这就要通过加好友或者加群来实现。
+            - 春节期间，支付宝的集五福活动成功吸引住人们的眼球，在一定程度上拉近了人们的距离，改善了人际关系。
